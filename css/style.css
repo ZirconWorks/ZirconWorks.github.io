@@ -1,0 +1,362 @@
+body {
+    font-family: "Niramit", sans-serif;
+    font-size: 16px;
+    color: #101010;
+    
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+@media (max-width: 991px) {
+    .footer {
+        position: fixed;
+        width: 100%;
+        padding: 50px 0;
+        left: 50%;
+        background-color: white;
+        text-align: center;
+        bottom: 0;
+        transform: translate(-50%, 4%);
+        margin: 0 auto;
+    }
+
+    .footer_img {
+        background-image: url("../assets/logo_mobile.svg");
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 146px;
+        width: 240px;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 992px) {
+    .footer {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+    }
+
+    .footer_img {
+        background-image: url("../assets/logo_desktop.svg");
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 46px;
+        width: 106px;
+        margin: 0 auto;
+    }
+}
+
+img {
+    pointer-events: none;
+}
+
+/* Effect Styles */
+.item {
+    padding: 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    width: 100%;
+    min-height: 1px;
+}
+
+.item_image {
+    top: 7px;
+    left: 7px;
+    display: -webkit-box;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    flex-direction: column;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    width: calc(100% - 2 * 7px);
+    height: calc(100% - 2 * 7px);
+}
+
+.item_info {
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    display: -webkit-box;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    flex-direction: column;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    width: calc(100% - 4 * 7px);
+    height: calc(100% - 2 * 14px);
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.item_header {
+    position: relative;
+    margin: 0 10 20px 10;
+    padding: 15px 0;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.item_header:after {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: block;
+    height: 2px;
+    width: 100%;
+    content: "";
+    background-color: #8d909b;
+}
+
+.item_links {
+    display: -webkit-box;
+    display: flex;
+}
+
+.item_link-block {
+    position: relative;
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+}
+
+.item_link-block:last-child {
+    margin-right: 0;
+}
+
+.item_link {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0s;
+            transition-delay: 0s;
+    display: -webkit-box;
+    display: flex;
+    -webkit-box-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+            justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #101010;
+    text-decoration: none !important;
+    border: 1px solid #101010;
+    border-radius: 50%;
+}
+
+.item_link:hover {
+    color: #fff;
+    background-color: #101010;
+}
+
+/* Effect Styles */
+.item_effect .item_info {
+    -webkit-transform: scale(0.4);
+            transform: scale(0.4);
+    opacity: 0;
+}
+
+.item_effect .item_header {
+    -webkit-transform: scale(1.3);
+            transform: scale(1.3);
+    opacity: 0;
+}
+
+.item_effect .item_header:after {
+    -webkit-transform: scaleX(1.3);
+            transform: scaleX(1.3);
+    opacity: 0;
+}
+
+.item_effect .item_link-block {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    opacity: 0;
+}
+
+.item_effect:hover .item_info {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.3s;
+            transition-duration: 0.3s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0s;
+            transition-delay: 0s;
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+}
+
+.item_effect:hover .item_header {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0.45s;
+            transition-delay: 0.45s;
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+}
+
+.item_effect:hover .item_header:after {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0.65s;
+            transition-delay: 0.65s;
+    -webkit-transform: scaleX(1);
+            transform: scaleX(1);
+    opacity: 1;
+}
+
+.item_effect:hover .item_link-block {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+}
+
+.item_effect:hover .item_link-block:first-child {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0.85s;
+            transition-delay: 0.85s;
+}
+
+.item_effect:hover .item_link-block:nth-child(2) {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 0.95s;
+            transition-delay: 0.95s;
+}
+
+.item_effect:hover .item_link-block:nth-child(3) {
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-duration: 0.2s;
+            transition-duration: 0.2s;
+    -webkit-transition-timing-function: linear;
+            transition-timing-function: linear;
+    -webkit-transition-delay: 1.05s;
+            transition-delay: 1.05s;
+}
+
+/* Responsive Design  */
+@media (min-width: 576px) {
+    .item {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 992px) {
+    .item {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 50%;
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .item {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 33.333333%;
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+@media (min-width: 576px) {
+    .container {
+        max-width: 540px;
+    }
+}
+
+@media (max-width: 991px) {
+    .container {
+        padding-bottom: 250px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+.container {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 80%;
+    text-align: center;
+}
+
+.img-fluid {
+    max-width: 100%;
+}
+
+@media (max-width: 991px) {
+    .item_header {
+        font-size: 2vh;
+    }
+
+    .item_link-block {
+        height: 75px;
+        width: 75px;
+        margin-right: 20px;
+    }
+
+    i {
+        font-size: 48px !important;
+    }
+}
