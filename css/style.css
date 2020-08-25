@@ -15,7 +15,7 @@ body {
     .footer {
         position: fixed;
         width: 100%;
-        padding: 50px 0;
+        padding: 25px 0;
         left: 50%;
         background-color: white;
         text-align: center;
@@ -28,8 +28,8 @@ body {
         background-image: url("../assets/logo_mobile.svg");
         background-repeat: no-repeat;
         background-size: contain;
-        height: 146px;
-        width: 240px;
+        height: 73px;
+        width: 120px;
         margin: 0 auto;
     }
 }
@@ -314,7 +314,7 @@ img {
 
 @media (max-width: 991px) {
     .container {
-        padding-bottom: 250px;
+        padding-bottom: 100px;
     }
 }
 
@@ -328,6 +328,7 @@ img {
 @media (min-width: 992px) {
     .container {
         max-width: 960px;
+        padding-top: 10%;
     }
 }
 
@@ -351,12 +352,8 @@ img {
     }
 
     .item_link-block {
-        height: 75px;
-        width: 75px;
+        height: 37.5px;
+        width: 37.5px;
         margin-right: 20px;
-    }
-
-    i {
-        font-size: 48px !important;
     }
 }
