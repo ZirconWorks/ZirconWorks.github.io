@@ -15,7 +15,7 @@ body {
     .footer {
         position: fixed;
         width: 100%;
-        padding: 25px 0;
+        padding: 12.5px 0;
         left: 50%;
         background-color: white;
         text-align: center;
@@ -28,8 +28,8 @@ body {
         background-image: url("../assets/logo_mobile.svg");
         background-repeat: no-repeat;
         background-size: contain;
-        height: 73px;
-        width: 120px;
+        height: 36.5px;
+        width: 60px;
         margin: 0 auto;
     }
 }
