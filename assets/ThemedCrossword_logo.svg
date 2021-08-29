@@ -1,9 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
-  <defs>
-    <clipPath id="clip-path">
-      <rect id="Rectangle_264" data-name="Rectangle 264" width="200" height="200" transform="translate(2149 -3044)" fill="#fff" stroke="#707070" stroke-width="1"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
   <g id="Group_4243" data-name="Group 4243" transform="translate(-3725 3935)">
     <g id="Mask_Group_170" data-name="Mask Group 170" transform="translate(1626 -841)" clip-path="url(#clip-path)">
       <g id="Group_4213" data-name="Group 4213" transform="translate(2149.105 -3043.842)">

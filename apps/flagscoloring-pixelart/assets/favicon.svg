@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_69" data-name="Ellipse 69" cx="100" cy="100" r="100" transform="translate(3419 2266)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="ic_launcher" transform="translate(-3419 -2266)" clip-path="url(#clip-path)">
+    <g id="Group_4304" data-name="Group 4304" transform="translate(3416.014 2264.013)">
+      <g transform="translate(3.384 2.287)">
+        <path id="Path_21173" data-name="Path 21173" d="M8.7,0H26.089V26.089H0V8.7A8.7,8.7,0,0,1,8.7,0Z" fill="red"/>
+        <path id="Path_21174" data-name="Path 21174" d="M8.194.15H24.283a.653.653,0,0,1,.649.667V24.279a.653.653,0,0,1-.653.653H.817a.653.653,0,0,1-.667-.653V8.194A8.044,8.044,0,0,1,8.194.15Z" transform="translate(0.503 0.503)" fill="none"/>
+      </g>
+      <rect width="26.089" height="26.089" transform="translate(25.122 2.287)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(46.863 2.287)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(68.602 2.287)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(90.339 2.287)" fill="red"/>
+      <g transform="translate(112.081 2.287)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 2.287)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 2.287)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 2.287)">
+        <path id="Path_21175" data-name="Path 21175" d="M0,0H17.391a8.7,8.7,0,0,1,8.7,8.7V26.089H0Z" fill="#085f5f"/>
+        <path id="Path_21176" data-name="Path 21176" d="M.817.15H16.906A8.044,8.044,0,0,1,24.95,8.195V24.283a.653.653,0,0,1-.653.653H.817a.653.653,0,0,1-.667-.658V.817A.653.653,0,0,1,.817.15Z" transform="translate(0.503 0.503)" fill="none" stroke="#fff" stroke-width="0.3"/>
+      </g>
+      <rect width="26.089" height="26.089" transform="translate(3.384 24.025)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(25.122 24.025)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(46.863 24.025)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(68.602 24.025)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(90.339 24.025)" fill="#fff"/>
+      <g transform="translate(112.081 24.025)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 24.025)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 24.025)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 24.025)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <rect width="26.089" height="26.089" transform="translate(3.384 45.766)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(25.122 45.766)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(46.863 45.766)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(68.602 45.766)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(90.339 45.766)" fill="#fff"/>
+      <g transform="translate(112.081 45.766)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 45.766)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 45.766)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 45.766)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <rect width="26.089" height="26.089" transform="translate(3.384 67.505)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(25.122 67.505)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(46.863 67.505)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(68.602 67.505)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(90.339 67.505)" fill="#fff"/>
+      <g transform="translate(112.081 67.505)" fill="#fff" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 67.505)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 67.505)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 67.505)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <rect width="26.089" height="26.089" transform="translate(3.384 89.242)" fill="red"/>
+      <rect width="26.089" height="26.089" transform="translate(25.122 89.242)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(46.863 89.242)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(68.602 89.242)" fill="#fff"/>
+      <rect width="26.089" height="26.089" transform="translate(90.339 89.242)" fill="#fff"/>
+      <g transform="translate(112.081 89.242)" fill="#fff" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 89.242)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 89.242)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 89.242)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(3.384 110.985)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(25.122 110.985)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(46.863 110.985)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(68.602 110.985)" fill="#fff" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(90.339 110.985)" fill="#fff" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(112.081 110.985)" fill="#fff" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 110.985)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 110.985)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 110.985)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(3.384 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(25.122 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(46.863 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(68.602 132.722)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(90.339 132.722)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(112.081 132.722)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 132.722)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(3.384 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(25.122 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(46.863 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(68.602 154.46)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(90.339 154.46)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(112.081 154.46)" fill="#ffc107" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 154.46)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(3.384 176.197)">
+        <path id="Path_21177" data-name="Path 21177" d="M0,0H26.089V26.089H8.7a8.7,8.7,0,0,1-8.7-8.7Z" fill="#085f5f"/>
+        <path id="Path_21178" data-name="Path 21178" d="M.817.15H24.279a.653.653,0,0,1,.653.667V24.279a.653.653,0,0,1-.653.653H8.195A8.044,8.044,0,0,1,.15,16.888V.817A.653.653,0,0,1,.817.15Z" transform="translate(0.503 0.503)" fill="none" stroke="#fff" stroke-width="0.3"/>
+      </g>
+      <g transform="translate(25.122 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(46.863 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(68.602 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(90.339 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(112.081 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(133.819 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(155.557 176.197)" fill="#085f5f" stroke="#fff" stroke-width="0.3">
+        <rect width="26.089" height="26.089" stroke="none"/>
+        <rect x="0.15" y="0.15" width="25.789" height="25.789" fill="none"/>
+      </g>
+      <g transform="translate(177.294 176.197)">
+        <path id="Path_21179" data-name="Path 21179" d="M0,0H26.089V17.391a8.7,8.7,0,0,1-8.7,8.7H0Z" fill="#085f5f"/>
+        <path id="Path_21180" data-name="Path 21180" d="M.817.15H24.279a.653.653,0,0,1,.653.667V16.906a8.044,8.044,0,0,1-8.044,8.044H.817a.653.653,0,0,1-.667-.671V.817A.653.653,0,0,1,.817.15Z" transform="translate(0.503 0.503)" fill="none" stroke="#fff" stroke-width="0.3"/>
+      </g>
+      <text transform="translate(121.161 14.731)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(143.384 14.731)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 14.731)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 14.731)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(121.161 36.953)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(143.384 36.953)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 36.953)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 36.953)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(121.161 59.176)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(143.384 59.176)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 59.176)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 59.176)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(56.717 81.398)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(78.939 81.398)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(101.161 81.398)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(123.384 81.398)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(145.606 81.398)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(165.606 81.398)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(187.828 81.398)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(56.717 103.62)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(78.939 103.62)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(101.161 103.62)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(123.384 103.62)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(145.606 103.62)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(165.606 103.62)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(187.828 103.62)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(12.272 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(34.495 125.842)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(56.717 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(78.939 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(101.161 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(123.384 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(145.606 125.842)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(165.606 125.842)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(187.828 125.842)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(12.272 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(34.495 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(56.717 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(78.939 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(101.161 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(123.384 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(143.384 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 148.064)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(12.272 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(34.495 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(56.717 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(77.606 170.287)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(99.828 170.287)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(121.161 170.287)" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">2</tspan></text>
+      <text transform="translate(143.384 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 170.287)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(12.272 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(34.495 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(56.717 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(77.606 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(99.828 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(121.161 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(143.384 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(165.606 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <text transform="translate(187.828 192.509)" fill="#d1d1d1" font-size="7" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">1</tspan></text>
+      <rect width="91.302" height="91.302" rx="2" transform="translate(55.557 58.807)" fill="#0fbebe"/>
+    </g>
+  </g>
+</svg>
