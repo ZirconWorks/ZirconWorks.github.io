@@ -1,75 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
-  <g id="Group_4243" data-name="Group 4243" transform="translate(-3725 3935)">
-    <g id="Mask_Group_170" data-name="Mask Group 170" transform="translate(1626 -841)" clip-path="url(#clip-path)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_256" data-name="Rectangle 256" width="200" height="200" transform="translate(2149 -3044)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_4308" data-name="Group 4308" transform="translate(-4345 -2346)">
+    <g id="Mask_Group_167" data-name="Mask Group 167" transform="translate(2246 5440)" clip-path="url(#clip-path)">
       <g id="Group_4213" data-name="Group 4213" transform="translate(2149.105 -3043.842)">
-        <path id="Subtraction_2" data-name="Subtraction 2" d="M99.895,199.29a99.417,99.417,0,0,1-29.588-4.478,17.5,17.5,0,1,0-28.592-14.32c-2.359-1.705-4.665-3.532-6.857-5.431A17.53,17.53,0,0,0,24.73,164.932c-1.9-2.2-3.732-4.506-5.433-6.859A17.5,17.5,0,1,0,4.978,129.481a99.984,99.984,0,0,1,0-59.175A17.5,17.5,0,1,0,19.3,41.714c1.706-2.36,3.534-4.666,5.43-6.856a17.529,17.529,0,0,0,10.135-10.13c2.2-1.9,4.5-3.73,6.857-5.431A17.5,17.5,0,1,0,70.308,4.978a99.984,99.984,0,0,1,59.174,0A17.5,17.5,0,1,0,158.075,19.3c2.36,1.706,4.667,3.534,6.858,5.432a17.527,17.527,0,0,0,10.128,10.133c1.9,2.2,3.729,4.5,5.43,6.856a17.5,17.5,0,1,0,14.32,28.593,99.982,99.982,0,0,1,0,59.176,17.5,17.5,0,1,0-14.319,28.592c-1.705,2.358-3.533,4.665-5.433,6.859a17.526,17.526,0,0,0-10.127,10.127c-2.2,1.9-4.5,3.729-6.858,5.432a17.5,17.5,0,1,0-28.593,14.32,99.416,99.416,0,0,1-29.587,4.472Zm0-35.5a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.895,163.791Zm40.7-40.7a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.895,123.092Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5ZM181.29,82.4a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.9,82.4Zm-40.7,0A17.5,17.5,0,1,0,76.7,99.9,17.5,17.5,0,0,0,59.2,82.4Zm-40.7,0A17.5,17.5,0,1,0,36,99.9,17.5,17.5,0,0,0,18.5,82.4ZM140.593,41.7a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.9,41.7Zm-40.7,0A17.5,17.5,0,1,0,76.7,59.2,17.5,17.5,0,0,0,59.2,41.7ZM99.895,1a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.895,1Z" transform="translate(0 0)" fill="#fcc210"/>
-        <g id="Rectangle_244" data-name="Rectangle 244" transform="translate(80.915)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <path id="Subtraction_2" data-name="Subtraction 2" d="M99.895,199.29a99.417,99.417,0,0,1-29.588-4.478,17.5,17.5,0,1,0-28.592-14.32c-2.359-1.7-4.665-3.532-6.857-5.431A17.53,17.53,0,0,0,24.73,164.932c-1.9-2.2-3.732-4.506-5.433-6.859A17.5,17.5,0,1,0,4.978,129.481a99.984,99.984,0,0,1,0-59.175A17.5,17.5,0,1,0,19.3,41.714c1.706-2.36,3.534-4.666,5.43-6.856a17.529,17.529,0,0,0,10.135-10.13c2.2-1.9,4.5-3.73,6.857-5.431A17.5,17.5,0,1,0,70.308,4.978a99.984,99.984,0,0,1,59.174,0A17.5,17.5,0,1,0,158.075,19.3c2.36,1.706,4.667,3.534,6.858,5.432a17.527,17.527,0,0,0,10.128,10.133c1.9,2.2,3.729,4.5,5.43,6.856a17.5,17.5,0,1,0,14.32,28.593,99.983,99.983,0,0,1,0,59.176,17.5,17.5,0,1,0-14.319,28.592c-1.705,2.358-3.533,4.665-5.433,6.859a17.526,17.526,0,0,0-10.127,10.127c-2.2,1.9-4.5,3.729-6.858,5.432a17.5,17.5,0,1,0-28.593,14.32,99.415,99.415,0,0,1-29.587,4.472Zm0-35.5a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm40.7-40.7a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,140.6,123.09Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5ZM181.29,82.4a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,181.29,82.4Zm-40.7,0a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,140.59,82.4Zm-40.7,0a17.508,17.508,0,1,0,.01,0Zm-40.7,0a17.507,17.507,0,1,0,.007,0Zm-40.7,0a17.507,17.507,0,1,0,.007,0Zm122.1-40.7a17.5,17.5,0,1,0,17.5,17.5,17.5,17.5,0,0,0-17.5-17.5Zm-40.7,0a17.506,17.506,0,1,0,.007,0Zm-40.7,0A17.5,17.5,0,1,0,76.7,59.2,17.5,17.5,0,0,0,59.193,41.7ZM99.895,1a17.5,17.5,0,1,0,17.5,17.5A17.5,17.5,0,0,0,99.895,1Z" fill="#fcc210"/>
+        <g id="Rectangle_244" data-name="Rectangle 244" transform="translate(80.915)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="V" transform="translate(92.902 25.192)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">C</tspan></text>
-        <g id="Rectangle_244-2" data-name="Rectangle 244" transform="translate(40.698 40.698)" stroke="#000" stroke-width="5" stroke-dasharray="50">
+        <text id="V" transform="translate(92.902 25.192)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">C</tspan></text>
+        <g id="Rectangle_244-2" data-name="Rectangle 244" transform="translate(40.698 40.698)" stroke="#000" stroke-width="1.998" stroke-dasharray="17">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="2.5" y="2.5" width="31.998" height="31.998" rx="15.999" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="W" transform="translate(48.357 67.89)" fill="#fff" font-size="22" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">W</tspan></text>
-        <g id="Rectangle_244-3" data-name="Rectangle 244" transform="translate(80.915 40.698)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="W" transform="translate(47.357 67.89)" fill="#fff" font-size="23" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">W</tspan></text>
+        <g id="Rectangle_244-3" data-name="Rectangle 244" transform="translate(80.915 40.698)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="E" transform="translate(92.304 66.89)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
-        <g id="Rectangle_244-4" data-name="Rectangle 244" transform="translate(122.093 40.698)" stroke="#000" stroke-width="5" stroke-dasharray="50">
+        <text id="E" transform="translate(93.304 65.89)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
+        <g id="Rectangle_244-4" data-name="Rectangle 244" transform="translate(122.093 40.698)" stroke="#000" stroke-width="1.998" stroke-dasharray="17">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="2.5" y="2.5" width="31.998" height="31.998" rx="15.999" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="O" transform="translate(132.713 66.89)" fill="#fff" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">O</tspan></text>
-        <g id="Rectangle_244-5" data-name="Rectangle 244" transform="translate(0 81.395)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="O" transform="translate(131.713 65.89)" fill="#fff" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">O</tspan></text>
+        <g id="Rectangle_244-5" data-name="Rectangle 244" transform="translate(0 81.395)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="I" transform="translate(11.391 107.589)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">C</tspan></text>
-        <g id="Rectangle_244-6" data-name="Rectangle 244" transform="translate(40.957 81.395)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="I" transform="translate(10.391 106.589)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">C</tspan></text>
+        <g id="Rectangle_244-6" data-name="Rectangle 244" transform="translate(40.957 81.395)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="A" transform="translate(51.746 107.588)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
-        <g id="Rectangle_244-7" data-name="Rectangle 244" transform="translate(80.915 81.395)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="A" transform="translate(51.746 108.588)" font-size="23" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
+        <g id="Rectangle_244-7" data-name="Rectangle 244" transform="translate(80.915 81.395)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="S" transform="translate(91.099 107.588)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">O</tspan></text>
-        <g id="Rectangle_244-8" data-name="Rectangle 244" transform="translate(121.871 81.395)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="S" transform="translate(91.099 108.588)" font-size="23" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">O</tspan></text>
+        <g id="Rectangle_244-8" data-name="Rectangle 244" transform="translate(121.871 81.395)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="O-2" data-name="O" transform="translate(135.058 107.588)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
-        <g id="Rectangle_244-9" data-name="Rectangle 244" transform="translate(162.828 81.395)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="O-2" data-name="O" transform="translate(134.058 106.588)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
+        <g id="Rectangle_244-9" data-name="Rectangle 244" transform="translate(162.828 81.395)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="R" transform="translate(175.815 107.588)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
-        <g id="Rectangle_244-10" data-name="Rectangle 244" transform="translate(40.698 122.093)" stroke="#000" stroke-width="5" stroke-dasharray="50">
+        <text id="R" transform="translate(174.815 106.588)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
+        <g id="Rectangle_244-10" data-name="Rectangle 244" transform="translate(40.698 122.093)" stroke="#000" stroke-width="1.998" stroke-dasharray="17">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="2.5" y="2.5" width="31.998" height="31.998" rx="15.999" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="D" transform="translate(53.117 147.286)" fill="#fff" font-size="19" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">D</tspan></text>
-        <g id="Rectangle_244-11" data-name="Rectangle 244" transform="translate(80.915 122.093)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="D" transform="translate(51.117 147.286)" fill="#fff" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">D</tspan></text>
+        <g id="Rectangle_244-11" data-name="Rectangle 244" transform="translate(80.915 122.093)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="P" transform="translate(93.706 147.286)" font-size="20" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
-        <g id="Rectangle_244-12" data-name="Rectangle 244" transform="translate(122.093 122.093)" stroke="#000" stroke-width="5" stroke-dasharray="50">
+        <text id="P" transform="translate(93.706 147.286)" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
+        <g id="Rectangle_244-12" data-name="Rectangle 244" transform="translate(122.093 122.093)" stroke="#000" stroke-width="1.998" stroke-dasharray="17">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="2.5" y="2.5" width="31.998" height="31.998" rx="15.999" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="R-2" data-name="R" transform="translate(133.453 148.285)" fill="#fff" font-size="21" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
-        <g id="Rectangle_244-13" data-name="Rectangle 244" transform="translate(80.915 162.791)" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="21">
+        <text id="R-2" data-name="R" transform="translate(132.453 149.285)" fill="#fff" font-size="23" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">R</tspan></text>
+        <g id="Rectangle_244-13" data-name="Rectangle 244" transform="translate(80.915 162.791)" fill="#fff" stroke="#000" stroke-width="1.998" stroke-dasharray="20">
           <rect width="36.998" height="36.998" rx="18.499" stroke="none"/>
-          <rect x="1" y="1" width="34.998" height="34.998" rx="17.499" fill="none"/>
+          <rect x="0.999" y="0.999" width="35" height="35" rx="17.5" fill="none"/>
         </g>
-        <text id="A-2" data-name="A" transform="translate(93.355 188.983)" font-size="22" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
+        <text id="A-2" data-name="A" transform="translate(93.355 189.983)" font-size="23" font-family="SegoeUI-Bold, Segoe UI" font-weight="700"><tspan x="0" y="0">S</tspan></text>
       </g>
     </g>
-    <rect id="Rectangle_265" data-name="Rectangle 265" width="300" height="300" transform="translate(3725 -3935)" fill="none"/>
+    <rect id="Rectangle_1434" data-name="Rectangle 1434" width="300" height="300" transform="translate(4345 2346)" fill="none"/>
   </g>
 </svg>
